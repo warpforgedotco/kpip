@@ -4,7 +4,7 @@ version = "0.0.1"
 description = "Pip Reimagined for Performance"
 readme = "README.md"
 license = "MIT"
-license-files = ["LICENSE.txt"]
+license-files = ["LICENSE.txt", "AUTHORS.txt"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
